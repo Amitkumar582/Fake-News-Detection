@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Fake News Detector — Heuristic</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Fake News Detector</h1>
+      <p class="subtitle">Demo Fast Heuristic Detector.</p>
+    </header>
+    <main>
+      <label>Title (optional)</label>
+      <input id="title" placeholder="Article title..." />
+      <label>Article text</label>
+      <textarea id="text" placeholder="Paste article text here..."></textarea>
+      <div class="row">
+        <button id="btn" class="btn primary">Analyze</button>
+        <button id="clear" class="btn">Clear</button>
+      </div>
+      <section id="result" class="result hidden" aria-live="polite">
+        <div class="badge" id="badge">PENDING</div>
+        <div class="details">
+          <p><strong>Label:</strong> <span id="label"></span></p>
+          <p><strong>Fake score:</strong> <span id="score"></span></p>
+          <p><strong>Estimated probability (fake):</strong> <span id="prob"></span></p>
+        </div>
+      </section>
+      <footer>
+        <small></small>
+      </footer>
+    </main>
+  </div>
+<script src="/static/script.js"></script>
+</body>
+</html>
